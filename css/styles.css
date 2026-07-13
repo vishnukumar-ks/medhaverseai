@@ -968,6 +968,9 @@ html {
     transform: translateY(-4px) scale(1.05);
 }
 
+.whatsapp-chat img {
+    max-width: 35px;
+}
 @media(max-width:991px){
     
 .navbar-toggler {
